@@ -1,8 +1,8 @@
 #!/usr/bin/env node
-// Stop: prima che Claude dichiari finito, lancia lint, typecheck e test
-// sui pacchetti toccati rispetto a origin/main. Se qualcosa fallisce, blocca
-// (exit 2) e rimanda l'errore a Claude, fino a 3 volte per sessione: poi lascia
-// chiudere, e Claude deve riportare il fallimento alla persona (regola in CLAUDE.md).
+// Stop: before Claude reports a task as done, run lint, typecheck and tests
+// on the packages touched since origin/main. On failure, block (exit 2) and send
+// the error back to Claude, up to 3 times per session: then let it stop, and
+// Claude must report the failure to the person (rule in CLAUDE.md).
 import { execSync, spawnSync } from "node:child_process";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -51,7 +51,7 @@ const steps = [
   ["test", ["-r", "--if-present", "--filter", `...[${base}]`, "run", "test"]],
 ];
 
-// Se pnpm non è nel PATH (mise non attivato nella shell), passa da `mise exec`.
+// If pnpm is not on PATH (mise not activated in the shell), go through `mise exec`.
 const hasPnpm = !spawnSync("pnpm", ["--version"], { stdio: "ignore" }).error;
 const run = (args) => (hasPnpm ? ["pnpm", args] : ["mise", ["exec", "--", "pnpm", ...args]]);
 
@@ -71,7 +71,7 @@ for (const [name, args] of steps) {
 
   const out = `${r.stdout ?? ""}${r.stderr ?? ""}`.trim().split("\n").slice(-60).join("\n");
   process.stderr.write(
-    `Verifica "${name}" fallita (tentativo ${count + 1}/${MAX_BLOCKS}). Sistema prima di chiudere il task.\n\n${out}\n`,
+    `Check "${name}" failed (attempt ${count + 1}/${MAX_BLOCKS}). Fix it before finishing the task.\n\n${out}\n`,
   );
   process.exit(2);
 }

@@ -1,4 +1,4 @@
-# Versioni degli strumenti per tutto il progetto: le usano mise in locale e la CI.
+# Tool versions for the whole project: used by mise locally and by CI.
 [tools]
 node = "24"
 pnpm = "12.28.0"

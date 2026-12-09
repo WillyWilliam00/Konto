@@ -1,4 +1,4 @@
-# Dipendenze e build
+# Dependencies and builds
 node_modules/
 dist/
 build/
@@ -12,7 +12,7 @@ ios/
 *.apk
 *.aab
 
-# Segreti: mai in git
+# Secrets: never in git
 .env
 .env.*
 *.pem
@@ -22,12 +22,12 @@ ios/
 *.keystore
 secrets/
 
-# Dati locali
+# Local data
 *.sqlite
 *.sqlite-*
 *.db
 
-# Claude Code: impostazioni personali
+# Claude Code: personal settings
 .claude/settings.local.json
 
 # OS / editor
