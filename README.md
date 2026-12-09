@@ -110,4 +110,7 @@ The full rules, including the ones for AI coding agents, are in [CLAUDE.md](CLAU
 
 ## License
 
-Not chosen yet. Until a license is added, all rights are reserved.
+Copyright © 2026 [WillyWilliam00](https://github.com/WillyWilliam00). All rights reserved.
+
+The source code is public so it can be read, but no license is granted: you may not copy, modify or
+redistribute it without written permission.
