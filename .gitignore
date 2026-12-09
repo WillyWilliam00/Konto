@@ -1,0 +1,35 @@
+# Dipendenze e build
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Expo / React Native
+.expo/
+android/
+ios/
+*.apk
+*.aab
+
+# Segreti: mai in git
+.env
+.env.*
+*.pem
+*.key
+*.p8
+*.jks
+*.keystore
+secrets/
+
+# Dati locali
+*.sqlite
+*.sqlite-*
+*.db
+
+# Claude Code: impostazioni personali
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+.idea/
