@@ -19,11 +19,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
-      - uses: pnpm/action-setup@v6
-      - uses: actions/setup-node@v7
-        with:
-          node-version-file: .nvmrc
-          cache: pnpm
+      # Installa node e pnpm alle versioni di mise.toml, come in locale.
+      - uses: jdx/mise-action@v5
       - run: pnpm install --frozen-lockfile
       - name: Lint e format (Biome)
         run: pnpm run lint:ci

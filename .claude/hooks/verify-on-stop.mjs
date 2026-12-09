@@ -51,8 +51,13 @@ const steps = [
   ["test", ["-r", "--if-present", "--filter", `...[${base}]`, "run", "test"]],
 ];
 
+// Se pnpm non è nel PATH (mise non attivato nella shell), passa da `mise exec`.
+const hasPnpm = !spawnSync("pnpm", ["--version"], { stdio: "ignore" }).error;
+const run = (args) => (hasPnpm ? ["pnpm", args] : ["mise", ["exec", "--", "pnpm", ...args]]);
+
 for (const [name, args] of steps) {
-  const r = spawnSync("pnpm", args, {
+  const [bin, argv] = run(args);
+  const r = spawnSync(bin, argv, {
     cwd: root,
     encoding: "utf8",
     env: { ...process.env, CI: "1" },

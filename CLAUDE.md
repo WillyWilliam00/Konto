@@ -17,7 +17,11 @@ specifici e i passi di CI/CD indicati in fondo a questo file.
 
 ## Comandi
 
+Le versioni di Node e pnpm sono fissate in `mise.toml` (usato anche dalla CI): con mise installato,
+`mise install` nella cartella del progetto prepara tutto. Non cambiarle senza una PR dedicata.
+
 ```bash
+mise install        # installa node e pnpm alle versioni del progetto
 pnpm install        # installa e attiva gli hook git (lefthook)
 pnpm check:fix      # Biome: format + lint con correzioni
 pnpm typecheck      # tsc --noEmit in ogni pacchetto
