@@ -1,5 +1,5 @@
 # Konto
 
-App personale per tracciare spese, entrate, budget e risparmi.
+Personal app to track expenses, income, budgets and savings.
 
-Monorepo pnpm: app Expo/React Native e server Node + Hono + SQLite. Regole di sviluppo e comandi in [CLAUDE.md](CLAUDE.md).
+pnpm monorepo: Expo/React Native app and Node + Hono + SQLite server. Development rules and commands are in [CLAUDE.md](CLAUDE.md).

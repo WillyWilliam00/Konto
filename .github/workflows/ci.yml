@@ -19,15 +19,15 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
-      # Installa node e pnpm alle versioni di mise.toml, come in locale.
+      # Installs node and pnpm at the mise.toml versions, same as locally.
       - uses: jdx/mise-action@v5
       - run: pnpm install --frozen-lockfile
-      - name: Lint e format (Biome)
+      - name: Lint and format (Biome)
         run: pnpm run lint:ci
       - name: Typecheck
         run: pnpm run typecheck
       - name: Test
         run: pnpm run test
-      # Da aggiungere quando nascono i pacchetti:
-      # - server: build dell'immagine Docker (senza push) e `drizzle-kit check`
+      # To add when the packages are created:
+      # - server: Docker image build (no push) and `drizzle-kit check`
       # - app: `npx expo-doctor`

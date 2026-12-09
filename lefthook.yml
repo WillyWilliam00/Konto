@@ -1,4 +1,4 @@
-# Hook git locali, uguali per persone e Claude. Installati da `pnpm install` (script prepare).
+# Local git hooks, the same for people and Claude. Installed by `pnpm install` (prepare script).
 pre-commit:
   commands:
     biome:

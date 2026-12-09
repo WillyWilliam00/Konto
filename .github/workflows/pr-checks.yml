@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   title:
-    name: Titolo PR (Conventional Commits)
+    name: PR title (Conventional Commits)
     runs-on: ubuntu-latest
     steps:
       - uses: amannn/action-semantic-pull-request@v6
@@ -29,13 +29,13 @@ jobs:
           requireScope: false
 
   size:
-    name: Dimensione PR
+    name: PR size
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
-      - name: Conta le righe modificate
+      - name: Count changed lines
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}

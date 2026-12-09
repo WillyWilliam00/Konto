@@ -1,27 +1,27 @@
-## Cosa
+## What
 
-<!-- Cosa cambia, in 1-3 frasi. -->
+<!-- What changes, in 1-3 sentences. -->
 
-## Perché
+## Why
 
-<!-- Il problema o l'obiettivo. Link al thread o all'issue se c'è. -->
+<!-- The problem or goal. Link the issue or discussion if there is one. -->
 
-## Come l'ho testato
+## How I tested it
 
-<!-- Test aggiunti/aggiornati, comandi lanciati, prove manuali. -->
+<!-- Tests added/updated, commands run, manual checks. -->
 
-## Screenshot
+## Screenshots
 
-<!-- Solo per modifiche alla UI. Altrimenti cancella la sezione. -->
+<!-- UI changes only. Otherwise delete this section. -->
 
-## Migrazioni e rischi
+## Migrations and risks
 
-<!-- Migrazioni DB, cambi di config/segreti, cose da fare al deploy. "Nessuno" se non ce ne sono. -->
+<!-- DB migrations, config/secret changes, deploy steps. "None" if there are none. -->
 
 ## Checklist
 
-- [ ] Titolo in formato Conventional Commits (`tipo(scope): descrizione`)
-- [ ] Sotto le 400 righe, o spiegato perché no
-- [ ] Test per la logica nuova e per ogni bugfix
-- [ ] `pnpm verify` passa in locale
-- [ ] Nessun segreto, `.env` o chiave nel diff
+- [ ] Title follows Conventional Commits (`type(scope): description`)
+- [ ] Under 400 lines, or explained why not
+- [ ] Tests for new logic and for every bug fix
+- [ ] `pnpm verify` passes locally
+- [ ] No secrets, `.env` or keys in the diff

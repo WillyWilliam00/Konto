@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// PostToolUse: formatta con Biome il file appena scritto o modificato da Claude.
-// Non blocca mai: se Biome non è installato o il file non è supportato, esce in silenzio.
+// PostToolUse: format with Biome the file Claude just wrote or edited.
+// Never blocks: if Biome is not installed or the file is not supported, exits silently.
 import { spawnSync } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
