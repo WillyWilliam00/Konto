@@ -110,7 +110,8 @@ The full rules, including the ones for AI coding agents, are in [CLAUDE.md](CLAU
 
 ## License
 
-Copyright © 2026 [WillyWilliam00](https://github.com/WillyWilliam00). All rights reserved.
+Konto is free software, licensed under the [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0).
+You can use, study, modify and self-host it. If you distribute a modified version, or run one as a
+service that others use over a network, you must make its source code available under the same license.
 
-The source code is public so it can be read, but no license is granted: you may not copy, modify or
-redistribute it without written permission.
+Copyright © 2026 [WillyWilliam00](https://github.com/WillyWilliam00).
