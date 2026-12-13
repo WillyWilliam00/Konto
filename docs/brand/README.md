@@ -7,30 +7,30 @@ It follows the "Notturno" design system (dark first, periwinkle accent, Sora).
 
 ## Files
 
-| File | Use |
-| --- | --- |
-| `konto-mark.svg` | Mark, dark theme colours, transparent background |
-| `konto-mark-light.svg` | Mark, light theme colours |
-| `konto-mark-mono.svg` | Mark in one colour (themed icons, notifications, widgets) |
-| `konto-lockup-dark.svg` | Mark + wordmark on dark backgrounds |
-| `konto-lockup-light.svg` | Mark + wordmark on light backgrounds |
-| `konto-app-icon.svg` | Square app icon with the navy background |
-| `png/icon.png` | Expo `icon` (1024 px, full bleed) |
-| `png/adaptive-icon-foreground.png` | Android adaptive icon foreground (1024 px, transparent) |
-| `png/adaptive-icon-monochrome.png` | Android 13+ themed icon (1024 px, white on transparent) |
-| `png/splash-icon.png` | `expo-splash-screen` image (1024 px, transparent) |
-| `png/favicon.png` | Web favicon (48 px) |
+| File                               | Use                                                       |
+| ---------------------------------- | --------------------------------------------------------- |
+| `konto-mark.svg`                   | Mark, dark theme colours, transparent background          |
+| `konto-mark-light.svg`             | Mark, light theme colours                                 |
+| `konto-mark-mono.svg`              | Mark in one colour (themed icons, notifications, widgets) |
+| `konto-lockup-dark.svg`            | Mark + wordmark on dark backgrounds                       |
+| `konto-lockup-light.svg`           | Mark + wordmark on light backgrounds                      |
+| `konto-app-icon.svg`               | Square app icon with the navy background                  |
+| `png/icon.png`                     | Expo `icon` (1024 px, full bleed)                         |
+| `png/adaptive-icon-foreground.png` | Android adaptive icon foreground (1024 px, transparent)   |
+| `png/adaptive-icon-monochrome.png` | Android 13+ themed icon (1024 px, white on transparent)   |
+| `png/splash-icon.png`              | `expo-splash-screen` image (1024 px, transparent)         |
+| `png/favicon.png`                  | Web favicon (48 px)                                       |
 
 The adaptive and monochrome PNGs keep the mark inside the 66 dp safe zone of the 108 dp canvas,
 so no launcher mask crops it.
 
 ## Colours
 
-| Token | Dark | Light |
-| --- | --- | --- |
-| Background | `#101624` | `#F3F5FA` |
-| Ring (action) | `#8FA2FF` | `#3D4FD6` |
-| Dot (good) | `#5DD3B0` | `#14876A` |
+| Token          | Dark      | Light     |
+| -------------- | --------- | --------- |
+| Background     | `#101624` | `#F3F5FA` |
+| Ring (action)  | `#8FA2FF` | `#3D4FD6` |
+| Dot (good)     | `#5DD3B0` | `#14876A` |
 | Wordmark (ink) | `#E8ECF5` | `#121A2B` |
 
 The wordmark is "konto" in Sora SemiBold (600), letter spacing -0.026 em, converted to outlines.
